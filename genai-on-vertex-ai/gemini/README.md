@@ -44,5 +44,7 @@ To run the notebooks you'll need access to a Google Cloud project with the Verte
 > [!TIP]
 > Refer [here](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/introduction-prompt-design) for introduction to prompt design, and [here](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/prompt-design-strategies) for Vertex Gemini prompting strategies and best practices.
 
+For annotated, runnable Python examples using the `google-genai` SDK, see the community guide [Gemini by Example](https://geminibyexample.com).
+
 ## Getting Help
 If you have any questions or find any problems, please report through GitHub issues.
